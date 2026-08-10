@@ -6,7 +6,7 @@ export const CATEGORIES = [
     key: "fresh",
     label: "Vegetables",
     count: "50+ Items",
-    bgColor: "#DCFCE7", // Mint / Green
+    bgColor: "#DCFCE7",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <path d="M18 7c-3.5 0-6 2.8-6 6.2 0 2.2 1.2 4.2 3 5.4L13.5 30h9l-1.5-11.4c1.8-1.2 3-3.2 3-5.4C24 9.8 21.5 7 18 7z" fill="#16A34A" />
@@ -20,7 +20,7 @@ export const CATEGORIES = [
     key: "fruits",
     label: "Fruits",
     count: "70+ Items",
-    bgColor: "#FEF08A", // Yellow
+    bgColor: "#FEF08A",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <circle cx="15" cy="20" r="8" fill="#EF4444" />
@@ -34,7 +34,7 @@ export const CATEGORIES = [
     key: "dairy",
     label: "Dairy",
     count: "50+ Items",
-    bgColor: "#DBEAFE", // Blue
+    bgColor: "#DBEAFE",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <rect x="11" y="11" width="14" height="18" rx="3" fill="#2563EB" />
@@ -47,7 +47,7 @@ export const CATEGORIES = [
     key: "seafood",
     label: "Seafood",
     count: "20+ Items",
-    bgColor: "#FFE4E6", // Rose / Coral
+    bgColor: "#FFE4E6",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <path d="M9 18c2.5-5 8-7 12.5-4.5 3.5 2 5.5 6 4.5 9.5-1 2.5-3.5 4.5-7 4.5-4.5 0-8-3.5-8-7 0-1 .5-2 1.5-2.5" fill="#F43F5E" />
@@ -60,7 +60,7 @@ export const CATEGORIES = [
     key: "meat",
     label: "Meat",
     count: "7+ Items",
-    bgColor: "#FEE2E2", // Soft Red
+    bgColor: "#FEE2E2",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <ellipse cx="18" cy="18" rx="11" ry="7.5" fill="#DC2626" />
@@ -73,7 +73,7 @@ export const CATEGORIES = [
     key: "egg",
     label: "Eggs",
     count: "7+ Items",
-    bgColor: "#FEF9C3", // Cream Yellow
+    bgColor: "#FEF9C3",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <ellipse cx="14" cy="19" rx="6" ry="8.5" fill="#FACC15" />
@@ -86,7 +86,7 @@ export const CATEGORIES = [
     key: "cafe",
     label: "Café & Bakery",
     count: "40+ Items",
-    bgColor: "#FFEDD5", // Orange
+    bgColor: "#FFEDD5",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <rect x="9" y="12" width="15" height="15" rx="3.5" fill="#D97706" />
@@ -99,7 +99,7 @@ export const CATEGORIES = [
     key: "home",
     label: "Home Care",
     count: "60+ Items",
-    bgColor: "#EDE9FE", // Lavender
+    bgColor: "#EDE9FE",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <path d="M7 16L18 7l11 9v12a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V16z" fill="#7C3AED" />
@@ -111,7 +111,7 @@ export const CATEGORIES = [
     key: "electronics",
     label: "Electronics",
     count: "45+ Items",
-    bgColor: "#CCFBF1", // Teal
+    bgColor: "#CCFBF1",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <rect x="8" y="10" width="20" height="14" rx="2.5" fill="#0D9488" />
@@ -123,7 +123,7 @@ export const CATEGORIES = [
     key: "beauty",
     label: "Beauty & Care",
     count: "35+ Items",
-    bgColor: "#FCE7F3", // Pink
+    bgColor: "#FCE7F3",
     icon: (
       <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
         <path d="M13 9h10v18a3.5 3.5 0 0 1-3.5 3.5h-3a3.5 3.5 0 0 1-3.5-3.5V9z" fill="#DB2777" />
@@ -146,8 +146,6 @@ export default function Categories({ active = "all", onSelect }) {
   return (
     <section className="zc-cat-section-root" id="categories-section">
       <div className="zc-cat-container">
-
-        {/* Section Heading & Navigation Arrows */}
         <div className="zc-cat-header-row">
           <div className="zc-cat-title-wrap">
             <h2 className="zc-cat-section-title">Shop By Category</h2>
@@ -183,7 +181,6 @@ export default function Categories({ active = "all", onSelect }) {
           </div>
         </div>
 
-        {/* Categories Horizontal Carousel */}
         <div className="zc-cat-scroll-track" ref={scrollRef}>
           {CATEGORIES.map((c) => {
             const isSelected = active === c.key;
@@ -199,7 +196,6 @@ export default function Categories({ active = "all", onSelect }) {
                   if (e.key === "Enter") onSelect?.(isSelected ? "all" : c.key);
                 }}
               >
-                {/* Pastel Circular Icon Wrap */}
                 <div className="zc-cat-icon-circle" style={{ backgroundColor: c.bgColor }}>
                   {c.icon}
                 </div>

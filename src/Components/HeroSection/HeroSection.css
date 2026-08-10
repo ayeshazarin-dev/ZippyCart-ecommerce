@@ -1,8 +1,3 @@
-/* ============================================================
-   ZippyCart — Crisp White Background Hero Section
-   Black & White with Olive Grey Green Theme
-   ============================================================ */
-
 .zc-hero-fresh-root {
   padding: 1.2rem clamp(0.75rem, 3vw, 2rem) 1.2rem;
   background-color: #F8F9FA;
@@ -14,9 +9,8 @@
   margin: 0 auto;
 }
 
-/* Main Curved Card - Pure White with Soft Olive Tint & Border */
 .zc-hero-curved-card {
-  background: #FFFFFF; /* Crisp Pure White */
+  background: #FFFFFF;
   border: 1.5px solid #E4E7E1;
   border-radius: 24px 24px 36px 36px;
   overflow: hidden;
@@ -33,7 +27,6 @@
   min-height: 320px;
 }
 
-/* Left Column */
 .zc-hero-left-content {
   display: flex;
   flex-direction: column;
@@ -45,26 +38,25 @@
   font-weight: 800;
   font-size: clamp(1.9rem, 3.5vw, 3rem);
   line-height: 1.15;
-  color: #18181B; /* Solid Charcoal Black */
+  color: #18181B;
   letter-spacing: -0.03em;
   margin-bottom: 0.8rem;
 }
 
 .zc-hero-subtext {
   font-size: clamp(0.85rem, 1.3vw, 0.98rem);
-  color: #52525B; /* Slate Grey */
+  color: #52525B;
   line-height: 1.55;
   max-width: 440px;
   margin-bottom: 1.4rem;
 }
 
-/* Shop Now Button in Olive Green */
 .zc-hero-cta-row {
   margin-bottom: 0;
 }
 
 .zc-hero-shop-btn {
-  background: #5B6E41; /* Earthy Olive Green */
+  background: #5B6E41;
   color: #FFFFFF;
   font-family: "Space Grotesk", sans-serif;
   font-weight: 700;
@@ -87,7 +79,6 @@
   transform: scale(0.98);
 }
 
-/* Right Visual Column */
 .zc-hero-right-visual {
   position: relative;
   display: flex;
@@ -112,7 +103,6 @@
   object-position: center top;
 }
 
-/* Floating Review Badge */
 .zc-floating-review-badge {
   position: absolute;
   bottom: 12px;
@@ -174,7 +164,6 @@
   color: #71717A;
 }
 
-/* Responsive */
 @media (max-width: 991px) {
   .zc-hero-grid {
     grid-template-columns: 1fr;

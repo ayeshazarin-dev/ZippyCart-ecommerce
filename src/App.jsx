@@ -18,7 +18,6 @@ function App() {
     <CartProvider>
       <BrowserRouter>
         <div className="zc-app">
-          {/* Core Routes */}
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/login" element={<Login />} />
@@ -28,7 +27,6 @@ function App() {
             <Route path="/tracking" element={<OrderTracking />} />
           </Routes>
 
-          {/* Interactive Global Drawers & Modals */}
           <CartDrawer />
           <LocationModal />
           <CheckoutModal />

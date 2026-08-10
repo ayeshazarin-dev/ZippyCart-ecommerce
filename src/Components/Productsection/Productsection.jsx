@@ -6,7 +6,6 @@ import products from "../../data/products";
 
 const DEALS = products.filter((p) => p.discount);
 
-/* ---------- Section title labels per category ---------- */
 const CATEGORY_LABELS = {
   cafe:        "Café Corner",
   home:        "Home Essentials",

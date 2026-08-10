@@ -6,7 +6,7 @@ import Logo from "../Logo/Logo";
 
 export default function Login() {
   const navigate = useNavigate();
-  const [step, setStep] = useState("phone"); // "phone" | "otp"
+  const [step, setStep] = useState("phone");
   const [phone, setPhone] = useState("");
   const [otp, setOtp] = useState("");
 
@@ -17,7 +17,6 @@ export default function Login() {
 
   const handleVerify = (e) => {
     e.preventDefault();
-    // hook up real verification here
   };
 
   const handleClose = () => {

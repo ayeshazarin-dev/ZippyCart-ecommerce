@@ -24,7 +24,6 @@ export default function CartPage() {
       <NavBar />
       <main className="zc-cart-page">
         <div className="zc-cart-container">
-          {/* Header */}
           <div className="zc-cart-header">
             <button className="zc-cart-back" onClick={() => navigate("/")} type="button">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -43,7 +42,6 @@ export default function CartPage() {
           </div>
 
           {items.length === 0 ? (
-            /* Empty state */
             <div className="zc-cart-empty">
               <div className="zc-cart-empty-icon">🛒</div>
               <h2 className="zc-cart-empty-title">Your cart is empty</h2>
@@ -57,9 +55,7 @@ export default function CartPage() {
             </div>
           ) : (
             <div className="zc-cart-body">
-              {/* Items list */}
               <div className="zc-cart-items">
-                {/* Delivery badge */}
                 <div className="zc-cart-delivery-strip">
                   <span className="zc-cart-delivery-dot" />
                   <span>Delivery in <strong>10 minutes</strong></span>
@@ -107,7 +103,6 @@ export default function CartPage() {
                 ))}
               </div>
 
-              {/* Summary */}
               <div className="zc-cart-summary">
                 <h3 className="zc-cart-summary-title">Order Summary</h3>
 

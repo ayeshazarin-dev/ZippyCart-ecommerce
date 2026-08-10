@@ -1,50 +1,38 @@
-/* ============================================================
-   ZippyCart — Design System & Theme Tokens
-   Modern Sophisticated Black & White with Olive Grey Green Theme
-   ============================================================ */
-
 :root {
-  /* Brand Palettes: Black & White + Olive Grey Green */
-  --zc-primary: #18181B;            /* Deep Matte Charcoal Black */
-  --zc-primary-dark: #09090B;       /* Ultra Deep Black */
-  --zc-primary-light: #27272A;      /* Rich Graphite */
-  --zc-primary-hover: #3F3F46;      /* Charcoal Hover */
+  --zc-primary: #18181B;
+  --zc-primary-dark: #09090B;
+  --zc-primary-light: #27272A;
+  --zc-primary-hover: #3F3F46;
   
-  /* Olive Grey Green Accents */
-  --zc-olive: #5B6E41;              /* Rich Earthy Olive Green */
-  --zc-olive-dark: #3F4E2D;         /* Deep Forest Olive */
-  --zc-olive-light: #7E9362;        /* Fresh Sage Olive */
-  --zc-olive-sage: #A3B18A;         /* Soft Sage Green */
-  --zc-olive-bg: #F0F4ED;           /* Subtle Olive Tint Background */
-  --zc-olive-tint: #E2EAD9;         /* Light Olive Card Tint */
+  --zc-olive: #5B6E41;
+  --zc-olive-dark: #3F4E2D;
+  --zc-olive-light: #7E9362;
+  --zc-olive-sage: #A3B18A;
+  --zc-olive-bg: #F0F4ED;
+  --zc-olive-tint: #E2EAD9;
 
-  /* Neutral Monochrome */
-  --zc-bg: #F8F9FA;                 /* Ultra Clean Off-White */
-  --zc-bg-surface: #FFFFFF;         /* Pure Crisp White */
+  --zc-bg: #F8F9FA;
+  --zc-bg-surface: #FFFFFF;
   --zc-card-bg: #FFFFFF;
-  --zc-border: #E4E7E1;             /* Soft Grey Border */
-  --zc-border-light: #F0F2EE;       /* Subtle Border */
+  --zc-border: #E4E7E1;
+  --zc-border-light: #F0F2EE;
   --zc-border-dark: #27272A;
   
-  /* Typography */
-  --zc-text-main: #18181B;          /* Solid Dark Charcoal */
-  --zc-text-muted: #52525B;         /* Slate Grey Text */
-  --zc-text-light: #A1A1AA;         /* Light Grey Text */
-  --zc-text-on-dark: #FFFFFF;       /* Pure White */
+  --zc-text-main: #18181B;
+  --zc-text-muted: #52525B;
+  --zc-text-light: #A1A1AA;
+  --zc-text-on-dark: #FFFFFF;
   
-  /* Shadows */
   --zc-shadow-sm: 0 1px 3px rgba(24, 24, 27, 0.05);
   --zc-shadow-md: 0 4px 16px rgba(24, 24, 27, 0.08);
   --zc-shadow-lg: 0 14px 36px rgba(24, 24, 27, 0.12);
   --zc-shadow-olive: 0 8px 24px rgba(91, 110, 65, 0.25);
   
-  /* Radius */
   --zc-radius-sm: 8px;
   --zc-radius-md: 14px;
   --zc-radius-lg: 22px;
   --zc-radius-full: 9999px;
   
-  /* Fonts */
   --zc-font-heading: 'Space Grotesk', 'Inter', -apple-system, sans-serif;
   --zc-font-body: 'Inter', system-ui, -apple-system, sans-serif;
 }
@@ -80,7 +68,6 @@ button {
   cursor: pointer;
 }
 
-/* Scrollbars */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;

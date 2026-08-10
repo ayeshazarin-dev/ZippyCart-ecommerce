@@ -17,9 +17,8 @@ export default function OrderTracking() {
   const navigate = useNavigate();
 
   const [currentStep, setCurrentStep] = useState(2);
-  const [secondsRemaining, setSecondsRemaining] = useState(480); // 8 mins
+  const [secondsRemaining, setSecondsRemaining] = useState(480);
 
-  // Auto-progress simulation
   useEffect(() => {
     const timer = setInterval(() => {
       setSecondsRemaining((prev) => {
@@ -59,7 +58,6 @@ export default function OrderTracking() {
       <NavBar />
       <main className="zc-track-page">
         <div className="zc-track-container">
-          {/* Header Card */}
           <div className="zc-track-head-card">
             <div className="zc-track-badge">
               <span className="zc-pulse-ring" />
@@ -71,7 +69,6 @@ export default function OrderTracking() {
             </h1>
             <p className="zc-track-order-id">Order ID: <strong>{order.orderId}</strong> &bull; {order.items.length} items</p>
 
-            {/* Progress Bar */}
             <div className="zc-track-progress-bar">
               <div
                 className="zc-track-progress-fill"
@@ -81,9 +78,7 @@ export default function OrderTracking() {
           </div>
 
           <div className="zc-track-grid">
-            {/* Left Column: Timeline + Map Simulation */}
             <div className="zc-track-left">
-              {/* Map Preview */}
               <div className="zc-track-map-card">
                 <div className="zc-map-header">
                   <span>📍 Dark Store (0.8 km away)</span>
@@ -98,7 +93,6 @@ export default function OrderTracking() {
                 </div>
               </div>
 
-              {/* Steps timeline */}
               <div className="zc-track-timeline">
                 <h3 className="zc-timeline-title">Delivery Status</h3>
                 {STEPS.map((step) => {
@@ -128,9 +122,7 @@ export default function OrderTracking() {
               </div>
             </div>
 
-            {/* Right Column: Rider Contact + Items */}
             <div className="zc-track-right">
-              {/* Rider Card */}
               <div className="zc-rider-card">
                 <div className="zc-rider-avatar">
                   <span>👨‍🚀</span>
@@ -147,7 +139,6 @@ export default function OrderTracking() {
                 </div>
               </div>
 
-              {/* Delivery Address */}
               <div className="zc-track-addr-card">
                 <h4 className="zc-addr-heading">Delivery Address</h4>
                 <p className="zc-addr-text">
@@ -156,7 +147,6 @@ export default function OrderTracking() {
                 </p>
               </div>
 
-              {/* Items Summary */}
               <div className="zc-track-items-card">
                 <h4 className="zc-items-heading">Items in this Order ({order.items.length})</h4>
                 <div className="zc-track-items-list">

@@ -55,7 +55,6 @@ export default function Newsletter() {
           </form>
         )}
 
-        {/* Decorative blobs */}
         <div className="zc-newsletter-blob zc-newsletter-blob--1" aria-hidden="true" />
         <div className="zc-newsletter-blob zc-newsletter-blob--2" aria-hidden="true" />
       </div>

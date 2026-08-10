@@ -16,7 +16,7 @@ export default function CheckoutModal() {
     placeOrder,
   } = useCart();
 
-  const [paymentMethod, setPaymentMethod] = useState("upi"); // "upi" | "gpay" | "card" | "cod"
+  const [paymentMethod, setPaymentMethod] = useState("upi");
   const [deliveryNote, setDeliveryNote] = useState("Leave at door / ring bell");
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -34,7 +34,6 @@ export default function CheckoutModal() {
   return (
     <div className="zc-checkout-backdrop" onClick={() => setIsCheckoutOpen(false)}>
       <div className="zc-checkout-modal" onClick={(e) => e.stopPropagation()}>
-        {/* Header */}
         <div className="zc-checkout-header">
           <div className="zc-checkout-title-wrap">
             <span className="zc-checkout-bolt">⚡</span>
@@ -53,7 +52,6 @@ export default function CheckoutModal() {
         </div>
 
         <form onSubmit={handlePlaceOrder} className="zc-checkout-form">
-          {/* Section 1: Address */}
           <div className="zc-checkout-section">
             <div className="zc-sec-head">
               <span className="zc-sec-num">1</span>
@@ -66,7 +64,6 @@ export default function CheckoutModal() {
             </div>
           </div>
 
-          {/* Section 2: Payment Method */}
           <div className="zc-checkout-section">
             <div className="zc-sec-head">
               <span className="zc-sec-num">2</span>
@@ -127,7 +124,6 @@ export default function CheckoutModal() {
             </div>
           </div>
 
-          {/* Section 3: Delivery Instruction */}
           <div className="zc-checkout-section">
             <div className="zc-sec-head">
               <span className="zc-sec-num">3</span>
@@ -147,7 +143,6 @@ export default function CheckoutModal() {
             </div>
           </div>
 
-          {/* Bill Overview */}
           <div className="zc-checkout-summary">
             <div className="zc-sum-row">
               <span>Items Subtotal ({items.length} items)</span>
@@ -176,7 +171,6 @@ export default function CheckoutModal() {
             </div>
           </div>
 
-          {/* Place Order CTA */}
           <button
             type="submit"
             className="zc-place-order-btn"

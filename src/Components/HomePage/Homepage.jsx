@@ -8,7 +8,6 @@ import Testimonials from "../Testimonials/Testimonials";
 import Newsletter from "../Newsletter/Newsletter";
 import Footer from "../Footer/Footer";
 
-/* Category keys for the overview mode */
 const REAL_CATS = CATEGORIES.map((c) => c.key);
 
 function HomePage() {
@@ -18,14 +17,10 @@ function HomePage() {
     <>
       <NavBar />
       <main>
-        {/* Main Hero Banner with Forest Green Curved Card */}
         <HeroSection />
-
-        {/* Shop By Category Section with Carousel */}
         <Categories active={activeCategory} onSelect={setActiveCategory} />
 
         {activeCategory === "all" ? (
-          /* ─── "All" view: Deals strip + Category product grids ─── */
           <>
             <DealsStrip />
             {REAL_CATS.map((cat) => (
@@ -33,13 +28,11 @@ function HomePage() {
             ))}
           </>
         ) : (
-          /* ─── Filtered single-category view ─── */
           <>
             <ProductGrid category={activeCategory} />
           </>
         )}
 
-        {/* <Testimonials /> */}
         <Newsletter />
       </main>
       <Footer />

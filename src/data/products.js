@@ -1,10 +1,5 @@
-/* ============================================================
-   ZippyCart — Centralized product data
-   Real Indian-market products with realistic studio photography images.
-   ============================================================ */
-
 const products = [
-  /* ──────────────────── Café ──────────────────── */
+
   {
     id: 1,
     name: "Nescafé Classic Instant Coffee",
@@ -76,7 +71,6 @@ const products = [
     isVeg: true,
   },
 
-  /* ──────────────────── Home ──────────────────── */
   {
     id: 6,
     name: "Surf Excel Matic Liquid",
@@ -143,7 +137,6 @@ const products = [
     gradient: "linear-gradient(135deg, #6ee7b7, #059669)",
   },
 
-  /* ──────────────────── Toys ──────────────────── */
   {
     id: 11,
     name: "Funskool Monopoly Classic",
@@ -210,7 +203,6 @@ const products = [
     gradient: "linear-gradient(135deg, #ddd6fe, #8b5cf6)",
   },
 
-  /* ──────────────────── Fresh ──────────────────── */
   {
     id: 16,
     name: "Amul Taaza Toned Milk",
@@ -282,7 +274,6 @@ const products = [
     isVeg: true,
   },
 
-  /* ──────────────────── Electronics ──────────────────── */
   {
     id: 21,
     name: "boAt Airdopes 141 Earbuds",
@@ -349,7 +340,6 @@ const products = [
     gradient: "linear-gradient(135deg, #d1fae5, #34d399)",
   },
 
-  /* ──────────────────── Mobiles ──────────────────── */
   {
     id: 26,
     name: "Spigen Rugged Armor Case (iPhone 15)",
@@ -416,7 +406,6 @@ const products = [
     gradient: "linear-gradient(135deg, #f5f5f4, #a8a29e)",
   },
 
-  /* ──────────────────── Beauty ──────────────────── */
   {
     id: 31,
     name: "Nivea Body Lotion Nourishing",
@@ -483,7 +472,6 @@ const products = [
     gradient: "linear-gradient(135deg, #d9f99d, #65a30d)",
   },
 
-  /* ──────────────────── Fashion ──────────────────── */
   {
     id: 36,
     name: "Levi's Slim Fit Crew T-Shirt",
@@ -550,7 +538,6 @@ const products = [
     gradient: "linear-gradient(135deg, #f0f9ff, #e0e7ff)",
   },
 
-  /* ──────────────────── Care Her (girls) ──────────────────── */
   {
     id: 41,
     name: "Whisper Ultra Clean XL Wings",

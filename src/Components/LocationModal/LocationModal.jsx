@@ -47,7 +47,6 @@ export default function LocationModal() {
           </button>
         </div>
 
-        {/* Search input */}
         <div className="zc-loc-search-wrap">
           <input
             type="text"
@@ -59,13 +58,11 @@ export default function LocationModal() {
           />
         </div>
 
-        {/* Current location tag */}
         <div className="zc-current-loc-badge">
           <span className="zc-dot-pulse" />
           <span>Current: <strong>{selectedLocation.area}, {selectedLocation.city} ({selectedLocation.pincode})</strong></span>
         </div>
 
-        {/* Suggested locations */}
         <div className="zc-loc-list">
           {filtered.map((loc, idx) => (
             <div

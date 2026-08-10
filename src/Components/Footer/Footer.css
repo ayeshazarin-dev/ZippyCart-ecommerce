@@ -1,10 +1,5 @@
-/* ============================================================
-   ZippyCart — Crisp White Background Footer
-   Black & White with Olive Grey Green Theme
-   ============================================================ */
-
 .zc-footer {
-  background: #FFFFFF; /* Crisp Pure White */
+  background: #FFFFFF;
   border-top: 1.5px solid #E4E7E1;
   font-family: "Inter", sans-serif;
   color: #18181B;
@@ -32,7 +27,7 @@
 }
 
 .zc-social-icon:hover {
-  background: #5B6E41; /* Earthy Olive Green */
+  background: #5B6E41;
   color: #FFFFFF;
   border-color: #5B6E41;
   transform: translateY(-2px);
@@ -48,12 +43,11 @@
   color: #A1A1AA;
 }
 
-/* Links */
 .zc-footer-head {
   font-family: "Space Grotesk", sans-serif;
   font-weight: 700;
   font-size: 0.95rem;
-  color: #18181B; /* Solid Charcoal */
+  color: #18181B;
   letter-spacing: 0.02em;
   margin-bottom: 1rem;
 }

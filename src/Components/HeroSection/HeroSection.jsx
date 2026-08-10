@@ -8,11 +8,9 @@ export default function HeroSection() {
   return (
     <section className="zc-hero-fresh-root">
       <div className="zc-hero-fresh-container">
-        {/* Main Curved Banner Card - Compact Height */}
         <div className="zc-hero-curved-card">
           <div className="zc-hero-grid">
 
-            {/* Left Content Column */}
             <div className="zc-hero-left-content">
               <h1 className="zc-hero-main-title">
                 We bring the store <br className="d-none d-md-block" />
@@ -24,7 +22,6 @@ export default function HeroSection() {
                 just order your desire products.
               </p>
 
-              {/* Shop Now CTA Button */}
               <div className="zc-hero-cta-row">
                 <button
                   type="button"
@@ -39,9 +36,7 @@ export default function HeroSection() {
               </div>
             </div>
 
-            {/* Right Courier & Fresh Produce Photo */}
             <div className="zc-hero-right-visual">
-              {/* Floating Review Badge */}
               <div className="zc-floating-review-badge">
                 <div className="zc-badge-bag-icon">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -60,7 +55,6 @@ export default function HeroSection() {
                 </div>
               </div>
 
-              {/* Delivery Courier image */}
               <div className="zc-courier-img-frame">
                 <img
                   src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&auto=format&fit=crop&q=80"

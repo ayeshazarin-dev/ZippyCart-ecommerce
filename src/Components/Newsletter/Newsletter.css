@@ -1,8 +1,3 @@
-/* ============================================================
-   ZippyCart — Newsletter Section
-   Olive Green Background Theme
-   ============================================================ */
-
 .zc-newsletter {
   padding: 0 clamp(1rem, 4vw, 3rem) 2.5rem;
   margin-bottom: 0;
@@ -33,13 +28,13 @@
   font-family: "Space Grotesk", sans-serif;
   font-weight: 800;
   font-size: 1.8rem;
-  color: #FFFFFF; /* Pure White */
+  color: #FFFFFF;
   letter-spacing: -0.02em;
   margin-bottom: 0.4rem;
 }
 
 .zc-newsletter-highlight {
-  color: #E2EAD9; /* Soft Light Sage */
+  color: #E2EAD9;
   text-decoration: underline;
   text-decoration-color: rgba(226, 234, 217, 0.4);
   text-underline-offset: 4px;
@@ -99,8 +94,8 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: #FFFFFF; /* Pure White Background */
-  color: #18181B; /* Solid Charcoal Text */
+  background: #FFFFFF;
+  color: #18181B;
   border: 1px solid #FFFFFF;
   border-radius: 12px;
   padding: 0.8rem 1.6rem;
@@ -160,7 +155,6 @@
   }
 }
 
-/* Decorative subtle glows */
 .zc-newsletter-blob {
   position: absolute;
   border-radius: 50%;

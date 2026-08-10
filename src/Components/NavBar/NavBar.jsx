@@ -23,7 +23,6 @@ export default function NavBar() {
         setIsWishlistOpen,
     } = useCart();
 
-    // Close search dropdown on click outside
     useEffect(() => {
         const handleClickOutside = (event) => {
             if (searchRef.current && !searchRef.current.contains(event.target)) {
@@ -36,13 +35,10 @@ export default function NavBar() {
 
     return (
         <header className="zc-header-root">
-            {/* Top micro border */}
             <div className="zc-header-top-stripe" />
 
             <nav className="zc-header-nav">
                 <div className="zc-header-container">
-
-                    {/* Left section: Hamburger Menu + Logo */}
                     <div className="zc-header-left">
                         <button
                             className="zc-hamburger-btn"
@@ -61,7 +57,6 @@ export default function NavBar() {
                         </Link>
                     </div>
 
-                    {/* Center section: Pill Search Bar */}
                     <div className="zc-search-col" ref={searchRef}>
                         <div className="zc-pill-search">
                             <input
@@ -88,7 +83,6 @@ export default function NavBar() {
                             </button>
                         </div>
 
-                        {/* Live Instant Search Dropdown */}
                         {isSearchFocused && query && (
                             <SearchDropdown
                                 query={query}
@@ -97,22 +91,8 @@ export default function NavBar() {
                         )}
                     </div>
 
-                    {/* Right section: Currency, Language, Cart, Profile */}
                     <div className="zc-header-right">
-
-                        {/* Currency Pill */}
                         <div className="zc-currency-wrap">
-                            {/* <button
-                className="zc-pill-btn zc-currency-btn"
-                type="button"
-                onClick={() => setShowCurrencyMenu((prev) => !prev)}
-              >
-                <span>{currency === "USD" ? "$ USD" : "₹ INR"}</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" className="zc-caret-icon">
-                  <path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </button> */}
-
                             {showCurrencyMenu && (
                                 <div className="zc-currency-dropdown">
                                     <button
@@ -133,16 +113,6 @@ export default function NavBar() {
                             )}
                         </div>
 
-                        {/* Language Pill */}
-                        {/* <button className="zc-pill-btn zc-lang-btn" type="button">
-                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-                                <circle cx="12" cy="12" r="9.5" stroke="currentColor" strokeWidth="1.8" />
-                                <path d="M2.5 12h19M12 2.5a14 14 0 0 1 0 19M12 2.5a14 14 0 0 0 0 19" stroke="currentColor" strokeWidth="1.8" />
-                            </svg>
-                            <span>English</span>
-                        </button> */}
-
-                        {/* Wishlist Pill */}
                         <button
                             className="zc-cart-pill-btn zc-wishlist-pill-btn"
                             type="button"
@@ -150,7 +120,6 @@ export default function NavBar() {
                             title="View Wishlist"
                             aria-label="View Wishlist"
                         >
-                            {/* <span className="zc-cart-pill-label">Wishlist</span> */}
                             <div className="zc-cart-pill-icon-wrap">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill={wishlist.length > 0 ? "#5B6E41" : "none"}>
                                     <path
@@ -167,7 +136,6 @@ export default function NavBar() {
                             </div>
                         </button>
 
-                        {/* Cart Pill */}
                         <button
                             className="zc-cart-pill-btn"
                             type="button"
@@ -175,7 +143,6 @@ export default function NavBar() {
                             title="View Cart"
                             aria-label="View Cart"
                         >
-                            {/* <span className="zc-cart-pill-label">Cart</span> */}
                             <div className="zc-cart-pill-icon-wrap">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                                     <path
@@ -192,7 +159,6 @@ export default function NavBar() {
                             </div>
                         </button>
 
-                        {/* User Avatar Circle */}
                         <button
                             className="zc-user-avatar-btn"
                             type="button"
@@ -205,7 +171,6 @@ export default function NavBar() {
                                 className="zc-avatar-img"
                             />
                         </button>
-
                     </div>
                 </div>
             </nav>

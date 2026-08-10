@@ -1,8 +1,3 @@
-/* ============================================================
-   ZippyCart — Shop By Category Carousel
-   Black, White & Olive Grey Green Theme
-   ============================================================ */
-
 .zc-cat-section-root {
   padding: 2.8rem clamp(1rem, 4vw, 3rem) 2rem;
   background-color: #F8F9FA;
@@ -16,7 +11,6 @@
   margin: 0 auto;
 }
 
-/* Header Row */
 .zc-cat-header-row {
   display: flex;
   align-items: flex-end;
@@ -35,7 +29,7 @@
   font-family: "Space Grotesk", sans-serif;
   font-weight: 800;
   font-size: clamp(1.6rem, 3vw, 2.1rem);
-  color: #18181B; /* Solid Charcoal */
+  color: #18181B;
   letter-spacing: -0.03em;
   margin: 0;
 }
@@ -47,7 +41,6 @@
   font-weight: 500;
 }
 
-/* Navigation Arrow Buttons */
 .zc-cat-arrows-wrap {
   display: flex;
   align-items: center;
@@ -75,9 +68,8 @@
   transform: translateY(-1px);
 }
 
-/* Active Olive Green Arrow button */
 .zc-cat-arrow-active {
-  background: #5B6E41; /* Earthy Olive Green */
+  background: #5B6E41;
   border-color: #5B6E41;
   color: #FFFFFF;
   box-shadow: 0 4px 14px rgba(91, 110, 65, 0.35);
@@ -90,7 +82,6 @@
   box-shadow: 0 6px 18px rgba(91, 110, 65, 0.45);
 }
 
-/* Scroll Track */
 .zc-cat-scroll-track {
   display: flex;
   gap: 1.2rem;
@@ -105,7 +96,6 @@
   display: none;
 }
 
-/* Category Card */
 .zc-cat-card {
   flex: 0 0 auto;
   width: 190px;
@@ -134,7 +124,6 @@
   box-shadow: 0 6px 20px rgba(91, 110, 65, 0.18);
 }
 
-/* Circle Icon Badge with Olive Soft Tones */
 .zc-cat-icon-circle {
   width: 54px;
   height: 54px;

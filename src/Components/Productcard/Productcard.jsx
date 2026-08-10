@@ -45,10 +45,8 @@ export default function Productcard({
 
   return (
     <div className="zc-pcard" onClick={() => navigate(`/product/${id}`)}>
-      {/* Discount Badge */}
       {discount && <span className="zc-pcard-badge">{discount}</span>}
 
-      {/* Wishlist Button with React SVG icon */}
       <button
         type="button"
         className={`zc-pcard-heart ${wishlisted ? "zc-heart-active" : ""}`}
@@ -69,7 +67,6 @@ export default function Productcard({
         </svg>
       </button>
 
-      {/* Product Image Wrap */}
       <div className="zc-pcard-img-wrap" style={!image ? { background: gradient } : {}}>
         {image ? (
           <img src={image} alt={name} className="zc-pcard-img" loading="lazy" />
@@ -77,7 +74,6 @@ export default function Productcard({
           <div className="zc-pcard-emoji">{emoji}</div>
         )}
 
-        {/* Veg badge on bottom left of image */}
         {isVeg && (
           <span className="zc-veg-badge" title="100% Vegetarian">
             <span className="zc-veg-dot" />

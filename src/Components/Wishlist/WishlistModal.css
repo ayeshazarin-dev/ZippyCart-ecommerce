@@ -1,7 +1,3 @@
-/* ============================================================
-   ZippyCart — Wishlist Modal Styles
-   ============================================================ */
-
 .zc-wishlist-modal {
   width: 100%;
   max-width: 780px;
@@ -64,7 +60,6 @@
   gap: 1rem;
 }
 
-/* Empty Wishlist Container matching user's photo */
 .zc-wishlist-empty-container {
   display: flex;
   flex-direction: column;
@@ -102,7 +97,7 @@
 }
 
 .zc-empty-wishlist-action-btn {
-  background: #5B6E41; /* Earthy Olive Green */
+  background: #5B6E41;
   color: #ffffff;
   border: 1px solid #7E9362;
   border-radius: 12px;

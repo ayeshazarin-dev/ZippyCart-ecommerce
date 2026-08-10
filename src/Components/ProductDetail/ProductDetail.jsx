@@ -49,7 +49,6 @@ export default function ProductDetail() {
     });
   };
 
-  // Get related products (same category, different product)
   const related = products
     .filter((p) => p.category === product.category && p.id !== product.id)
     .slice(0, 4);
@@ -67,7 +66,6 @@ export default function ProductDetail() {
       <NavBar />
       <main className="zc-pd-page">
         <div className="zc-pd-container">
-          {/* Breadcrumb */}
           <nav className="zc-pd-breadcrumb">
             <button type="button" onClick={() => navigate("/")}>Home</button>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
@@ -80,9 +78,7 @@ export default function ProductDetail() {
             <span>{product.name}</span>
           </nav>
 
-          {/* Product main section */}
           <div className="zc-pd-main">
-            {/* Image */}
             <div className="zc-pd-image-wrap">
               {product.discount && (
                 <span className="zc-pd-badge">{product.discount}</span>
@@ -96,7 +92,6 @@ export default function ProductDetail() {
               </div>
             </div>
 
-            {/* Info */}
             <div className="zc-pd-info">
               <div className="zc-pd-delivery-tag">
                 <span className="zc-pd-pulse-dot" />
@@ -120,7 +115,6 @@ export default function ProductDetail() {
 
               <p className="zc-pd-description">{product.description}</p>
 
-              {/* Add to cart actions */}
               <div className="zc-pd-actions">
                 {count === 0 ? (
                   <button className="zc-pd-add-btn" type="button" onClick={handleAdd}>
@@ -141,7 +135,6 @@ export default function ProductDetail() {
                 </button>
               </div>
 
-              {/* Nutrition info */}
               <div className="zc-pd-nutrition">
                 <h3 className="zc-pd-nutrition-title">Nutritional Info (per 100g)</h3>
                 <div className="zc-pd-nutrition-grid">
@@ -156,7 +149,6 @@ export default function ProductDetail() {
             </div>
           </div>
 
-          {/* Related products */}
           {related.length > 0 && (
             <section className="zc-pd-related">
               <h2 className="zc-pd-related-title">

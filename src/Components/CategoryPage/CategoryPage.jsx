@@ -11,7 +11,7 @@ export default function CategoryPage() {
   const { key } = useParams();
   const navigate = useNavigate();
 
-  const [sortBy, setSortBy] = useState("popular"); // "popular" | "price-asc" | "price-desc" | "discount"
+  const [sortBy, setSortBy] = useState("popular");
   const [vegOnly, setVegOnly] = useState(false);
 
   const isDeals = key === "deals";
@@ -23,7 +23,6 @@ export default function CategoryPage() {
     ? products.filter((p) => p.discount)
     : products.filter((p) => p.category === key);
 
-  // Apply Filter and Sorting
   const filteredItems = useMemo(() => {
     let list = [...rawItems];
 
@@ -69,7 +68,6 @@ export default function CategoryPage() {
       <NavBar />
       <main className="zc-catpage">
         <div className="zc-catpage-container">
-          {/* Header */}
           <div className="zc-catpage-header">
             <button className="zc-catpage-back-btn" onClick={() => navigate("/")} type="button">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -82,7 +80,6 @@ export default function CategoryPage() {
             </div>
           </div>
 
-          {/* Filter & Sort Controls Bar */}
           <div className="zc-filter-bar">
             <div className="zc-filter-left">
               <button
@@ -110,7 +107,6 @@ export default function CategoryPage() {
             </div>
           </div>
 
-          {/* Product grid */}
           {filteredItems.length === 0 ? (
             <div className="zc-catpage-empty">
               <h4>No matching products</h4>

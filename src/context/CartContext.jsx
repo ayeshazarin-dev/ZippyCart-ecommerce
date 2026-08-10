@@ -9,7 +9,6 @@ const AVAILABLE_COUPONS = [
   { code: "SUPERDEAL", discountPercent: 20, maxDiscount: 100, minOrder: 149, label: "20% OFF on all grocery items" },
 ];
 
-/* ---- Reducer ---- */
 function cartReducer(state, action) {
   switch (action.type) {
     case "ADD_ITEM": {
@@ -45,13 +44,11 @@ function cartReducer(state, action) {
 export function CartProvider({ children }) {
   const [items, dispatch] = useReducer(cartReducer, []);
   
-  // UI state modals & drawers
   const [isCartDrawerOpen, setIsCartDrawerOpen] = useState(false);
   const [isLocationModalOpen, setIsLocationModalOpen] = useState(false);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
   const [isWishlistOpen, setIsWishlistOpen] = useState(false);
 
-  // Delivery Location
   const [selectedLocation, setSelectedLocation] = useState({
     area: "Sector 47",
     city: "Gurugram",
@@ -60,18 +57,14 @@ export function CartProvider({ children }) {
     address: "Tower B, Flat 402, Nirvana Country, Sector 47",
   });
 
-  // Wishlist
   const [wishlist, setWishlist] = useState([]);
 
-  // Active coupon
   const [appliedCoupon, setAppliedCoupon] = useState(null);
   const [couponError, setCouponError] = useState("");
 
-  // Orders and Tracking
   const [activeOrder, setActiveOrder] = useState(null);
   const [orderHistory, setOrderHistory] = useState([]);
 
-  // Toast notifications
   const [toast, setToast] = useState(null);
 
   const showToast = (message, type = "success") => {
@@ -129,12 +122,10 @@ export function CartProvider({ children }) {
 
   const productSavings = Math.max(0, originalTotal - itemTotal);
 
-  // Free delivery threshold is ₹199 (or if FREESHIP coupon is applied)
   const isFreeDelivery = itemTotal >= 199 || (appliedCoupon && appliedCoupon.freeShipping && itemTotal >= appliedCoupon.minOrder);
   const deliveryFee = items.length === 0 ? 0 : (isFreeDelivery ? 0 : 25);
   const freeDeliveryShortfall = Math.max(0, 199 - itemTotal);
 
-  // Calculate coupon discount
   const couponDiscount = useMemo(() => {
     if (!appliedCoupon || itemTotal < appliedCoupon.minOrder) return 0;
     if (appliedCoupon.flatDiscount) return appliedCoupon.flatDiscount;
@@ -145,7 +136,7 @@ export function CartProvider({ children }) {
     return 0;
   }, [appliedCoupon, itemTotal]);
 
-  const finalPayable = Math.max(0, itemTotal - couponDiscount + deliveryFee + (items.length > 0 ? 3 : 0)); // ₹3 handling charge
+  const finalPayable = Math.max(0, itemTotal - couponDiscount + deliveryFee + (items.length > 0 ? 3 : 0));
 
   const applyCoupon = (code) => {
     setCouponError("");
@@ -169,7 +160,6 @@ export function CartProvider({ children }) {
     showToast("Coupon removed", "info");
   };
 
-  // Place order
   const placeOrder = (paymentMethod, deliveryAddress) => {
     const newOrder = {
       orderId: `ZC-${Math.floor(100000 + Math.random() * 900000)}`,

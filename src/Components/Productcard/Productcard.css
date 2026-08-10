@@ -1,8 +1,3 @@
-/* ============================================================
-   ZippyCart — Product Card Styles
-   Olive Grey Green & Charcoal Black Theme
-   ============================================================ */
-
 .zc-pcard {
   position: relative;
   background: #FFFFFF;
@@ -24,12 +19,11 @@
   border-color: #5B6E41;
 }
 
-/* Discount Badge in Olive Grey Green */
 .zc-pcard-badge {
   position: absolute;
   top: 0.65rem;
   left: 0.65rem;
-  background: #5B6E41; /* Earthy Olive Green */
+  background: #5B6E41;
   color: #FFFFFF;
   font-size: 0.68rem;
   font-weight: 700;
@@ -40,7 +34,6 @@
   letter-spacing: 0.02em;
 }
 
-/* Wishlist Icon Button */
 .zc-pcard-heart {
   position: absolute;
   top: 0.65rem;
@@ -183,7 +176,6 @@
   text-decoration: line-through;
 }
 
-/* ADD Button in Olive Grey Green */
 .zc-pcard-add {
   background: #FFFFFF;
   color: #5B6E41;

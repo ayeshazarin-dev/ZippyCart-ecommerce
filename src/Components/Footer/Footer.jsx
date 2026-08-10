@@ -74,7 +74,6 @@ export default function Footer() {
     <footer className="zc-footer">
       <div className="container-fluid px-3 px-lg-5 py-5">
         <div className="row gy-4">
-          {/* Brand column */}
           <div className="col-12 col-lg-3">
             <div className="zc-footer-logo">
               <Logo theme="light" size="medium" showTagline={true} />
@@ -92,7 +91,6 @@ export default function Footer() {
             <p className="zc-footer-license mb-0">FSSAI Lic No: 10024099001234</p>
           </div>
 
-          {/* Company links */}
           <div className="col-6 col-lg-3">
             <ul className="zc-footer-links list-unstyled mb-0">
               {COMPANY_LINKS.map((l) => (
@@ -103,7 +101,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Legal / business links */}
           <div className="col-6 col-lg-3">
             <ul className="zc-footer-links list-unstyled mb-0">
               {LEGAL_LINKS.map((l) => (
@@ -114,7 +111,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Download app */}
           <div className="col-12 col-lg-3">
             <p className="zc-footer-heading">Download App</p>
             <div className="d-flex flex-column gap-2 zc-store-btns">

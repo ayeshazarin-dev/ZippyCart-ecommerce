@@ -1,7 +1,3 @@
-/* ============================================================
-   ZippyCart — Cart Page
-   ============================================================ */
-
 .zc-cart-page {
   padding: 1.5rem clamp(1rem, 4vw, 3rem);
   min-height: 60vh;
@@ -12,7 +8,6 @@
   margin: 0 auto;
 }
 
-/* Header */
 .zc-cart-header {
   display: flex;
   align-items: center;
@@ -65,7 +60,6 @@
   opacity: 0.7;
 }
 
-/* Empty state */
 .zc-cart-empty {
   text-align: center;
   padding: 3rem 1rem;
@@ -117,7 +111,6 @@
   box-shadow: 0 10px 24px rgba(91, 46, 255, 0.3);
 }
 
-/* Body layout */
 .zc-cart-body {
   display: grid;
   grid-template-columns: 1fr 340px;
@@ -125,7 +118,6 @@
   align-items: flex-start;
 }
 
-/* Delivery strip */
 .zc-cart-delivery-strip {
   display: flex;
   align-items: center;
@@ -156,7 +148,6 @@
   animation: zc-pulse 1.8s ease-out infinite;
 }
 
-/* Items */
 .zc-cart-item {
   display: flex;
   align-items: center;
@@ -279,7 +270,6 @@
   color: #ff5e3a;
 }
 
-/* Summary card */
 .zc-cart-summary {
   background: #fff;
   border: 1px solid #ece9fb;
@@ -371,7 +361,6 @@
   100% { transform: scale(2.6); opacity: 0; }
 }
 
-/* Mobile responsive */
 @media (max-width: 767.98px) {
   .zc-cart-body {
     grid-template-columns: 1fr;

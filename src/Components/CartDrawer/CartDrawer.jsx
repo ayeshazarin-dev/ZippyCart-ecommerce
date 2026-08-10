@@ -49,10 +49,8 @@ export default function CartDrawer() {
   return (
     <div className="zc-drawer-overlay" onClick={() => setIsCartDrawerOpen(false)}>
       <aside className="zc-drawer" onClick={(e) => e.stopPropagation()} aria-label="Shopping Cart">
-        {/* Header */}
         <div className="zc-drawer-header">
           <div className="zc-drawer-title-wrap">
-            {/* <h2 className="zc-drawer-title">My Cart</h2> */}
             <span className="zc-drawer-badge">{totalItems} items</span>
           </div>
 
@@ -66,7 +64,6 @@ export default function CartDrawer() {
           </button>
         </div>
 
-        {/* Free Delivery Meter */}
         <div className="zc-delivery-meter d-none" >
           <div className="zc-meter-text">
             {isFreeDelivery ? (
@@ -84,7 +81,6 @@ export default function CartDrawer() {
           </div>
         </div>
 
-        {/* Delivery ETA banner */}
         <div className="zc-drawer-eta-banner">
           <span className="zc-drawer-pulse" />
           <div className="zc-drawer-eta-details">
@@ -93,7 +89,6 @@ export default function CartDrawer() {
           </div>
         </div>
 
-        {/* Body content */}
         {items.length === 0 ? (
           <div className="zc-drawer-empty">
             <div className="zc-drawer-empty-svg-wrap">
@@ -121,7 +116,6 @@ export default function CartDrawer() {
           </div>
         ) : (
           <div className="zc-drawer-body">
-            {/* Items list */}
             <div className="zc-drawer-items">
               {items.map((item) => (
                 <div className="zc-drawer-item" key={item.id}>
@@ -157,7 +151,6 @@ export default function CartDrawer() {
               ))}
             </div>
 
-            {/* Coupons Section */}
             <div className="zc-drawer-coupons">
               <h4 className="zc-coupons-heading">Apply Coupon</h4>
               {appliedCoupon ? (
@@ -189,7 +182,6 @@ export default function CartDrawer() {
                   </form>
                   {couponError && <p className="zc-coupon-error">{couponError}</p>}
 
-                  {/* Quick coupon suggestions */}
                   <div className="zc-coupon-chips">
                     {availableCoupons.map((c) => (
                       <button
@@ -206,7 +198,6 @@ export default function CartDrawer() {
               )}
             </div>
 
-            {/* Bill Summary */}
             <div className="zc-drawer-bill">
               <h4 className="zc-bill-heading">Bill Details</h4>
               <div className="zc-bill-row">
@@ -238,7 +229,6 @@ export default function CartDrawer() {
           </div>
         )}
 
-        {/* Footer actions */}
         {items.length > 0 && (
           <div className="zc-drawer-footer">
             <button
