@@ -1,0 +1,92 @@
+/* ============================================================
+   ZippyCart — Section layout (shared by DealsStrip + ProductGrid)
+   Black, White & Olive Grey Green Theme
+   ============================================================ */
+
+.zc-section {
+  padding: 1.8rem clamp(1rem, 4vw, 3rem);
+}
+
+.zc-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+}
+
+.zc-section-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: #18181B; /* Charcoal Black */
+  letter-spacing: -0.02em;
+}
+
+.zc-section-title-accent {
+  color: #5B6E41; /* Earthy Olive Green */
+}
+
+.zc-section-viewall {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: none;
+  border: none;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #5B6E41; /* Olive Green */
+  cursor: pointer;
+  transition: gap 0.15s ease, color 0.15s ease;
+}
+
+.zc-section-viewall:hover {
+  gap: 0.55rem;
+  color: #3F4E2D;
+}
+
+/* Horizontal scroll row */
+.zc-scroll-row {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 0.5rem;
+  scrollbar-width: none;
+}
+
+.zc-scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+.zc-scroll-item {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+  width: 180px;
+}
+
+/* Product grid */
+.zc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 575.98px) {
+  .zc-section {
+    padding: 1.2rem 1rem;
+  }
+
+  .zc-section-title {
+    font-size: 1.15rem;
+  }
+
+  .zc-scroll-item {
+    width: 155px;
+  }
+
+  .zc-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+}

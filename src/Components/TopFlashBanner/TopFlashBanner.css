@@ -1,0 +1,105 @@
+/* ============================================================
+   ZippyCart — Top Flash Sale Urgency Banner
+   ============================================================ */
+
+.zc-flash-bar {
+  background: linear-gradient(90deg, #18112e 0%, #2f1266 50%, #4c114f 100%);
+  color: #ffffff;
+  padding: 0.45rem 1rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  border-bottom: 1px solid rgba(255, 94, 58, 0.25);
+  position: relative;
+  z-index: 1040;
+}
+
+.zc-flash-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.zc-flash-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: linear-gradient(90deg, #ff5e3a, #ff3d7f);
+  color: #ffffff;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  box-shadow: 0 0 10px rgba(255, 94, 58, 0.4);
+}
+
+.zc-flash-fire {
+  animation: zc-flash-pulse 1.2s infinite ease-in-out;
+}
+
+@keyframes zc-flash-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+.zc-flash-msg {
+  color: #f3effe;
+  font-weight: 500;
+}
+
+.zc-flash-msg strong {
+  color: #ffd166;
+  font-weight: 700;
+}
+
+.zc-flash-timer {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.zc-timer-label {
+  color: #c9bcf0;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.zc-timer-digits {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.zc-digit-box {
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+  padding: 0.15rem 0.4rem;
+  font-family: "Space Grotesk", monospace;
+  font-weight: 700;
+  color: #ffffff;
+  min-width: 24px;
+  text-align: center;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.zc-timer-sep {
+  color: #ff5e3a;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .zc-flash-inner {
+    justify-content: center;
+    gap: 0.5rem;
+    text-align: center;
+  }
+  .zc-flash-msg {
+    display: none;
+  }
+}

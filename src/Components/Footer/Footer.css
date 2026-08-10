@@ -1,0 +1,93 @@
+/* ============================================================
+   ZippyCart — Crisp White Background Footer
+   Black & White with Olive Grey Green Theme
+   ============================================================ */
+
+.zc-footer {
+  background: #FFFFFF; /* Crisp Pure White */
+  border-top: 1.5px solid #E4E7E1;
+  font-family: "Inter", sans-serif;
+  color: #18181B;
+}
+
+.zc-footer-logo {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.zc-footer-socials {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.zc-social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #F8F9FA;
+  color: #18181B;
+  display: grid;
+  place-items: center;
+  transition: all 0.15s ease;
+  border: 1px solid #E4E7E1;
+}
+
+.zc-social-icon:hover {
+  background: #5B6E41; /* Earthy Olive Green */
+  color: #FFFFFF;
+  border-color: #5B6E41;
+  transform: translateY(-2px);
+}
+
+.zc-footer-copy {
+  font-size: 0.8rem;
+  color: #71717A;
+}
+
+.zc-footer-license {
+  font-size: 0.72rem;
+  color: #A1A1AA;
+}
+
+/* Links */
+.zc-footer-head {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #18181B; /* Solid Charcoal */
+  letter-spacing: 0.02em;
+  margin-bottom: 1rem;
+}
+
+.zc-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.zc-footer-link {
+  color: #52525B;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.zc-footer-link:hover {
+  color: #5B6E41;
+}
+
+.zc-footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #52525B;
+  margin-bottom: 0.6rem;
+}
+
+.zc-contact-icon {
+  color: #5B6E41;
+  flex-shrink: 0;
+}

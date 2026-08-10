@@ -1,0 +1,409 @@
+/* ============================================================
+   ZippyCart — Live 10-Minute Order Tracking Styles
+   ============================================================ */
+
+.zc-track-page {
+  padding: 1.5rem clamp(1rem, 4vw, 3rem);
+  background: #faf9ff;
+  min-height: 80vh;
+  font-family: "Inter", sans-serif;
+}
+
+.zc-track-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Head Card */
+.zc-track-head-card {
+  background: linear-gradient(135deg, #14121f 0%, #2f1266 100%);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 1.8rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 16px 40px rgba(47, 18, 102, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.zc-track-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #6ee7b7;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.74rem;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.zc-pulse-ring {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.4);
+  animation: zc-pulse-live 1.5s infinite;
+}
+
+@keyframes zc-pulse-live {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+.zc-track-eta-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  margin-bottom: 0.35rem;
+}
+
+.zc-track-timer-val {
+  background: linear-gradient(90deg, #ff5e3a, #ff3d7f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.zc-track-order-id {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 1.2rem;
+}
+
+.zc-track-progress-bar {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.15);
+  overflow: hidden;
+}
+
+.zc-track-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #10b981, #ff5e3a);
+  transition: width 0.5s ease;
+}
+
+/* Grid Layout */
+.zc-track-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 1.5rem;
+}
+
+/* Map Simulation Card */
+.zc-track-map-card {
+  background: #ffffff;
+  border: 1px solid #ece9fb;
+  border-radius: 16px;
+  padding: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+.zc-map-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #7a7492;
+  margin-bottom: 1.4rem;
+}
+
+.zc-map-route {
+  position: relative;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+}
+
+.zc-route-line {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #10b981 0%, #5b2eff 50%, #ff5e3a 100%);
+}
+
+.zc-rider-marker {
+  position: absolute;
+  top: -8px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: left 0.5s ease;
+}
+
+.zc-rider-icon {
+  font-size: 1.6rem;
+  background: #ffffff;
+  border: 2px solid #5b2eff;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 4px 12px rgba(91, 46, 255, 0.35);
+  animation: zc-rider-bob 1s ease-in-out infinite alternate;
+}
+
+@keyframes zc-rider-bob {
+  from { transform: translateY(0); }
+  to { transform: translateY(-4px); }
+}
+
+.zc-rider-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  background: #14121f;
+  color: #ffffff;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  margin-top: 0.3rem;
+  white-space: nowrap;
+}
+
+/* Timeline */
+.zc-track-timeline {
+  background: #ffffff;
+  border: 1px solid #ece9fb;
+  border-radius: 16px;
+  padding: 1.4rem;
+}
+
+.zc-timeline-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 1.2rem;
+}
+
+.zc-timeline-step {
+  display: flex;
+  gap: 1rem;
+  position: relative;
+  padding-bottom: 1.4rem;
+}
+
+.zc-timeline-step::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 30px;
+  bottom: 0;
+  width: 2px;
+  background: #ece9fb;
+}
+
+.zc-timeline-step:last-child::before {
+  display: none;
+}
+
+.zc-step-node {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #f4f1ff;
+  border: 2px solid #e0d9ff;
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #8a84a8;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.zc-step-done .zc-step-node {
+  background: #10b981;
+  border-color: #10b981;
+  color: #ffffff;
+}
+
+.zc-step-active .zc-step-node {
+  background: #5b2eff;
+  border-color: #5b2eff;
+  color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(91, 46, 255, 0.2);
+}
+
+.zc-step-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.15rem;
+}
+
+.zc-step-title-row strong {
+  font-size: 0.88rem;
+  color: #14121f;
+}
+
+.zc-step-time {
+  font-size: 0.72rem;
+  color: #8a84a8;
+}
+
+.zc-step-sub {
+  font-size: 0.78rem;
+  color: #6b6580;
+  margin: 0;
+}
+
+/* Right Column Cards */
+.zc-rider-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  background: #ffffff;
+  border: 1px solid #ece9fb;
+  border-radius: 16px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.zc-rider-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #ede6ff;
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.zc-rider-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.zc-rider-name {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #14121f;
+  margin: 0 0 0.1rem;
+}
+
+.zc-rider-vehicle {
+  font-size: 0.74rem;
+  color: #8a84a8;
+  display: block;
+}
+
+.zc-rider-rating {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #f59e0b;
+}
+
+.zc-rider-btn {
+  background: #10b981;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.45rem 0.85rem;
+  font-weight: 700;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.zc-track-addr-card,
+.zc-track-items-card {
+  background: #ffffff;
+  border: 1px solid #ece9fb;
+  border-radius: 16px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.zc-addr-heading,
+.zc-items-heading {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #14121f;
+  margin-bottom: 0.6rem;
+}
+
+.zc-addr-text {
+  font-size: 0.82rem;
+  color: #55506e;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.zc-track-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 0.8rem;
+}
+
+.zc-track-item-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+}
+
+.zc-item-emoji {
+  font-size: 1.2rem;
+}
+
+.zc-item-title-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.zc-item-title-col strong {
+  font-size: 0.82rem;
+  color: #14121f;
+}
+
+.zc-item-title-col span {
+  font-size: 0.7rem;
+  color: #8a84a8;
+}
+
+.zc-item-price {
+  color: #14121f;
+}
+
+.zc-track-bill-row {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 0.6rem;
+  border-top: 1px solid #ece9fb;
+  font-size: 0.9rem;
+}
+
+.zc-track-home-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #5b2eff, #ff3d7f);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.8rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(91, 46, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+  .zc-track-grid {
+    grid-template-columns: 1fr;
+  }
+}

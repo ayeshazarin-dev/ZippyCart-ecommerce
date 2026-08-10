@@ -1,0 +1,120 @@
+/* ============================================================
+   ZippyCart — Black, White & Olive Grey Green Logo Styles
+   ============================================================ */
+
+.zc-logo-root {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: "Space Grotesk", sans-serif;
+  user-select: none;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.zc-logo-root:hover {
+  transform: scale(1.02);
+}
+
+/* Icon Badge Container */
+.zc-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  flex-shrink: 0;
+  padding: 0;
+}
+
+.zc-logo-icon-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Sizes: Matching badge dimensions directly to font-size */
+.zc-logo--small .zc-logo-badge {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.zc-logo--small .zc-logo-title {
+  font-size: 1.25rem;
+}
+
+.zc-logo--medium .zc-logo-badge {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.zc-logo--medium .zc-logo-title {
+  font-size: 1.5rem;
+}
+
+.zc-logo--large .zc-logo-badge {
+  width: 2rem;
+  height: 2rem;
+}
+
+.zc-logo--large .zc-logo-title {
+  font-size: 2rem;
+}
+
+/* Typography */
+.zc-logo-text-group {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.zc-logo-title {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  display: flex;
+  align-items: baseline;
+}
+
+/* Dark Theme (Used on Black & Charcoal surfaces) */
+.zc-logo--dark .zc-logo-zippy {
+  color: #FFFFFF;
+}
+
+.zc-logo--dark .zc-logo-cart {
+  color: #A3B18A;
+  /* Soft Olive Green Accent */
+  margin-left: 2px;
+}
+
+.zc-logo--dark .zc-logo-sub {
+  font-size: 0.68rem;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 0.2rem;
+}
+
+/* Light Theme (Used on White & Crisp surfaces) */
+.zc-logo--light .zc-logo-badge {
+  background: transparent;
+  border: none;
+}
+
+.zc-logo--light .zc-logo-zippy {
+  color: #18181B;
+  /* Solid Charcoal Black */
+}
+
+.zc-logo--light .zc-logo-cart {
+  color: #5B6E41;
+  /* Rich Olive Green */
+  margin-left: 2px;
+}
+
+.zc-logo--light .zc-logo-sub {
+  font-size: 0.68rem;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  color: #52525B;
+  margin-top: 0.2rem;
+}

@@ -1,0 +1,584 @@
+/* ============================================================
+   ZippyCart — Slide-Over Mini Cart Drawer
+   ============================================================ */
+
+.zc-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 10, 35, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 1080;
+  display: flex;
+  justify-content: flex-end;
+  animation: zc-fade 0.25s ease-out;
+}
+
+@keyframes zc-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.zc-drawer {
+  width: 100%;
+  max-width: 440px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: -10px 0 40px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  animation: zc-slide-left 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  font-family: "Inter", sans-serif;
+  overflow: hidden;
+}
+
+@keyframes zc-slide-left {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Header */
+.zc-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 1.4rem;
+  border-bottom: 1px solid #ece9fb;
+  background: #faf9ff;
+}
+
+.zc-drawer-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.zc-drawer-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: #14121f;
+  margin: 0;
+}
+
+.zc-drawer-badge {
+  background: #F0F4ED;
+  color: #3F4E2D;
+  border: 1px solid #E2EAD9;
+  font-weight: 700;
+  font-size: 0.76rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
+.zc-drawer-close {
+  background: #F0F4ED;
+  border: 1px solid #E2EAD9;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  color: #18181B;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.zc-drawer-close:hover {
+  background: #5B6E41;
+  color: #FFFFFF;
+  border-color: #5B6E41;
+}
+
+/* Delivery Meter */
+.zc-delivery-meter {
+  background: #F0F4ED;
+  border-bottom: 1px solid #E2EAD9;
+  padding: 0.75rem 1.4rem;
+}
+
+.zc-meter-text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #3F4E2D;
+  margin-bottom: 0.45rem;
+}
+
+.zc-meter-free {
+  color: #5B6E41;
+  font-weight: 600;
+}
+
+.zc-meter-bar-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #E2EAD9;
+  overflow: hidden;
+}
+
+.zc-meter-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: #5B6E41;
+  transition: width 0.3s ease;
+}
+
+.zc-meter-bar-complete {
+  background: #5B6E41;
+}
+
+/* ETA Banner in Olive Grey Green */
+.zc-drawer-eta-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: #F0F4ED;
+  padding: 0.65rem 1.4rem;
+  border-bottom: 1px solid #E2EAD9;
+}
+
+.zc-drawer-pulse {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #5B6E41;
+  box-shadow: 0 0 0 3px rgba(91, 110, 65, 0.25);
+  flex-shrink: 0;
+}
+
+.zc-drawer-eta-details {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.78rem;
+}
+
+.zc-drawer-eta-details strong {
+  color: #18181B;
+  font-weight: 700;
+}
+
+.zc-drawer-eta-details span {
+  color: #5B6E41;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+/* Body / Scroll Area */
+.zc-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.2rem 1.4rem;
+  scrollbar-width: thin;
+}
+
+/* Items */
+.zc-drawer-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.4rem;
+}
+
+.zc-drawer-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.75rem;
+  background: #faf9ff;
+  border: 1px solid #ece9fb;
+  border-radius: 12px;
+  transition: box-shadow 0.15s ease;
+}
+
+.zc-drawer-item:hover {
+  box-shadow: 0 4px 12px rgba(20, 18, 31, 0.05);
+}
+
+.zc-drawer-item-img {
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  background: #ffffff;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid #ece9fb;
+}
+
+.zc-drawer-item-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.zc-drawer-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.zc-drawer-item-name {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #14121f;
+  margin-bottom: 0.1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.zc-drawer-item-qty {
+  font-size: 0.72rem;
+  color: #8a84a8;
+}
+
+.zc-drawer-item-prices {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+}
+
+.zc-drawer-price-now {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #14121f;
+}
+
+.zc-drawer-price-mrp {
+  font-size: 0.72rem;
+  color: #b3adc9;
+  text-decoration: line-through;
+}
+
+.zc-drawer-item-stepper {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: linear-gradient(135deg, #ff3d7f, #ff5e3a);
+  border-radius: 8px;
+  padding: 0.25rem 0.45rem;
+  flex-shrink: 0;
+}
+
+.zc-drawer-item-stepper button {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  width: 16px;
+  line-height: 1;
+}
+
+.zc-drawer-item-stepper span {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.82rem;
+  min-width: 14px;
+  text-align: center;
+}
+
+/* Coupons Section */
+.zc-drawer-coupons {
+  background: #fdfcff;
+  border: 1.5px dashed #d8b4fe;
+  border-radius: 12px;
+  padding: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+
+.zc-coupons-heading {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #14121f;
+  margin-bottom: 0.65rem;
+}
+
+.zc-applied-coupon-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ecfdf5;
+  border: 1px solid #10b981;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+}
+
+.zc-applied-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.zc-coupon-check {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #10b981;
+  color: #ffffff;
+  font-size: 0.75rem;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.zc-applied-left strong {
+  font-size: 0.86rem;
+  color: #065f46;
+  display: block;
+}
+
+.zc-applied-left span {
+  font-size: 0.72rem;
+  color: #047857;
+}
+
+.zc-coupon-remove-btn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-weight: 600;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.zc-coupon-form {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.zc-coupon-input {
+  flex: 1;
+  background: #ffffff;
+  border: 1.5px solid #ece9fb;
+  border-radius: 8px;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.zc-coupon-input:focus {
+  outline: none;
+  border-color: #7c3aed;
+}
+
+.zc-coupon-apply-btn {
+  background: #7c3aed;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.45rem 0.85rem;
+  font-weight: 700;
+  font-size: 0.82rem;
+  transition: opacity 0.15s;
+}
+
+.zc-coupon-apply-btn:hover {
+  opacity: 0.9;
+}
+
+.zc-coupon-error {
+  color: #ef4444;
+  font-size: 0.74rem;
+  margin: -0.3rem 0 0.5rem;
+}
+
+.zc-coupon-chips {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.zc-coupon-chip {
+  background: #faf5ff;
+  border: 1px solid #e9d5ff;
+  border-radius: 6px;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.74rem;
+  color: #6b21a8;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.zc-coupon-chip:hover {
+  background: #f3e8ff;
+}
+
+/* Bill Details */
+.zc-drawer-bill {
+  background: #faf9ff;
+  border: 1px solid #ece9fb;
+  border-radius: 12px;
+  padding: 0.9rem;
+}
+
+.zc-bill-heading {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #14121f;
+  margin-bottom: 0.7rem;
+}
+
+.zc-bill-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  color: #55506e;
+  margin-bottom: 0.5rem;
+}
+
+.zc-bill-free {
+  color: #10b981;
+  font-weight: 700;
+}
+
+.zc-bill-discount {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.zc-bill-divider {
+  height: 1px;
+  background: #e5e1f8;
+  margin: 0.6rem 0;
+}
+
+.zc-bill-total {
+  font-size: 0.95rem;
+  color: #14121f;
+  margin: 0;
+}
+
+/* Empty State in Black & Olive Theme */
+.zc-drawer-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+
+.zc-drawer-empty-svg-wrap {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #F0F4ED;
+  border: 1.5px solid #E2EAD9;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 4px 16px rgba(91, 110, 65, 0.1);
+}
+
+.zc-drawer-empty h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: #18181B;
+  margin-bottom: 0.4rem;
+}
+
+.zc-drawer-empty p {
+  font-size: 0.88rem;
+  color: #52525B;
+  max-width: 270px;
+  line-height: 1.5;
+  margin-bottom: 1.6rem;
+}
+
+.zc-drawer-shop-btn {
+  background: #5B6E41; /* Earthy Olive Green */
+  color: #FFFFFF;
+  border: 1px solid #7E9362;
+  border-radius: 12px;
+  padding: 0.8rem 1.8rem;
+  font-weight: 700;
+  font-size: 0.92rem;
+  box-shadow: 0 4px 14px rgba(91, 110, 65, 0.35);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.zc-drawer-shop-btn:hover {
+  background: #6D824E;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(91, 110, 65, 0.45);
+}
+
+/* Footer Checkout Action */
+.zc-drawer-footer {
+  padding: 1rem 1.4rem;
+  background: #ffffff;
+  border-top: 1px solid #ece9fb;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.zc-drawer-checkout-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.85rem 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 16px rgba(16, 185, 129, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.zc-drawer-checkout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.45);
+}
+
+.zc-btn-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.1;
+}
+
+.zc-btn-amount {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+}
+
+.zc-btn-total-items {
+  font-size: 0.65rem;
+  opacity: 0.85;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.zc-btn-right {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+}

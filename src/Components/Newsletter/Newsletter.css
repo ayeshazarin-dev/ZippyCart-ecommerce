@@ -1,0 +1,211 @@
+/* ============================================================
+   ZippyCart — Newsletter Section
+   Olive Green Background Theme
+   ============================================================ */
+
+.zc-newsletter {
+  padding: 0 clamp(1rem, 4vw, 3rem) 2.5rem;
+  margin-bottom: 0;
+  background-color: var(--zc-bg);
+}
+
+.zc-newsletter-inner {
+  position: relative;
+  background: linear-gradient(135deg, #5B6E41 0%, #465532 60%, #3B482A 100%);
+  border: 1px solid #7E9362;
+  border-radius: 24px;
+  padding: 2.8rem clamp(1.5rem, 5vw, 3.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(91, 110, 65, 0.28);
+}
+
+.zc-newsletter-content {
+  max-width: 460px;
+  position: relative;
+  z-index: 2;
+}
+
+.zc-newsletter-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: #FFFFFF; /* Pure White */
+  letter-spacing: -0.02em;
+  margin-bottom: 0.4rem;
+}
+
+.zc-newsletter-highlight {
+  color: #E2EAD9; /* Soft Light Sage */
+  text-decoration: underline;
+  text-decoration-color: rgba(226, 234, 217, 0.4);
+  text-underline-offset: 4px;
+}
+
+.zc-newsletter-sub {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.zc-newsletter-form {
+  display: flex;
+  gap: 0.75rem;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.zc-newsletter-input-wrap {
+  display: flex;
+  align-items: center;
+  background: #FFFFFF;
+  border: 1.5px solid transparent;
+  border-radius: 12px;
+  padding: 0 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.zc-newsletter-input-wrap:focus-within {
+  border-color: #18181B;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35);
+}
+
+.zc-newsletter-mail-icon {
+  color: #71717A;
+  flex-shrink: 0;
+}
+
+.zc-newsletter-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #18181B;
+  font-size: 0.9rem;
+  padding: 0.8rem 0.6rem;
+  width: 240px;
+}
+
+.zc-newsletter-input::placeholder {
+  color: #A1A1AA;
+}
+
+.zc-newsletter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #FFFFFF; /* Pure White Background */
+  color: #18181B; /* Solid Charcoal Text */
+  border: 1px solid #FFFFFF;
+  border-radius: 12px;
+  padding: 0.8rem 1.6rem;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  flex-shrink: 0;
+}
+
+.zc-newsletter-btn:hover {
+  background: #F0F4ED;
+  color: #3F4E2D;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+}
+
+.zc-newsletter-success {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.95rem;
+  position: relative;
+  z-index: 2;
+  animation: zc-fade-slide 0.4s ease;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+  padding: 0.75rem 1.2rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.zc-newsletter-check {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #5B6E41;
+  display: grid;
+  place-items: center;
+  font-size: 0.9rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+@keyframes zc-fade-slide {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Decorative subtle glows */
+.zc-newsletter-blob {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.zc-newsletter-blob--1 {
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 70%);
+  top: -120px;
+  right: -60px;
+}
+
+.zc-newsletter-blob--2 {
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+  bottom: -80px;
+  left: 40px;
+}
+
+@media (max-width: 767.98px) {
+  .zc-newsletter-inner {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem 1.5rem;
+  }
+
+  .zc-newsletter-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .zc-newsletter-input {
+    width: 100%;
+  }
+
+  .zc-newsletter-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .zc-newsletter-title {
+    font-size: 1.4rem;
+  }
+}

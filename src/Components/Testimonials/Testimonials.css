@@ -1,0 +1,128 @@
+/* ============================================================
+   ZippyCart — Testimonials Section
+   ============================================================ */
+
+.zc-testimonials {
+  padding: 3rem clamp(1rem, 4vw, 3rem);
+  background: #fff;
+}
+
+.zc-testimonials-head {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.zc-testimonials-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #14121f;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.4rem;
+}
+
+.zc-testimonials-accent {
+  background: linear-gradient(90deg, #5b2eff, #ff5e3a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.zc-testimonials-sub {
+  font-size: 0.92rem;
+  color: #8a84a8;
+}
+
+.zc-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.zc-review-card {
+  background: #faf9ff;
+  border: 1px solid #ece9fb;
+  border-radius: 16px;
+  padding: 1.4rem;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.zc-review-card:hover {
+  box-shadow: 0 12px 30px rgba(20, 18, 31, 0.08);
+  transform: translateY(-3px);
+}
+
+.zc-review-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.zc-review-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #fff;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.zc-review-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.zc-review-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #14121f;
+}
+
+.zc-review-tag {
+  font-size: 0.72rem;
+  color: #1dbf73;
+  font-weight: 600;
+}
+
+.zc-stars {
+  display: flex;
+  gap: 0.15rem;
+  margin-bottom: 0.65rem;
+}
+
+.zc-star--filled {
+  color: #fbbf24;
+}
+
+.zc-star--empty {
+  color: #e6e2f7;
+}
+
+.zc-review-text {
+  font-size: 0.88rem;
+  color: #55506e;
+  line-height: 1.55;
+  font-style: italic;
+  margin: 0;
+}
+
+@media (max-width: 575.98px) {
+  .zc-testimonials {
+    padding: 2rem 1rem;
+  }
+
+  .zc-testimonials-title {
+    font-size: 1.3rem;
+  }
+
+  .zc-testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}

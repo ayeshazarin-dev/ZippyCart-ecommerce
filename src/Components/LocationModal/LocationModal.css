@@ -1,0 +1,186 @@
+/* ============================================================
+   ZippyCart — Location Picker Modal Styles
+   ============================================================ */
+
+.zc-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 10, 35, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 1090;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  animation: zc-fade 0.2s ease-out;
+}
+
+.zc-loc-modal {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: zc-scale-up 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  font-family: "Inter", sans-serif;
+}
+
+@keyframes zc-scale-up {
+  from { transform: scale(0.92); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.zc-loc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+}
+
+.zc-loc-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.zc-loc-pin-icon {
+  font-size: 1.4rem;
+}
+
+.zc-loc-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #14121f;
+  margin: 0;
+}
+
+.zc-loc-close-btn {
+  background: #ede6ff;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  color: #5b2eff;
+  font-weight: 700;
+  transition: all 0.15s ease;
+}
+
+.zc-loc-close-btn:hover {
+  background: #ff3d7f;
+  color: #fff;
+}
+
+.zc-loc-search-wrap {
+  margin-bottom: 1rem;
+}
+
+.zc-loc-input {
+  width: 100%;
+  background: #faf9ff;
+  border: 1.5px solid #ece9fb;
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  font-family: inherit;
+  color: #14121f;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.zc-loc-input:focus {
+  outline: none;
+  border-color: #5b2eff;
+  box-shadow: 0 0 0 3px rgba(91, 46, 255, 0.12);
+  background: #fff;
+}
+
+.zc-current-loc-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #eafbf3;
+  color: #065f46;
+  padding: 0.55rem 0.85rem;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #a7f3d0;
+}
+
+.zc-dot-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+  flex-shrink: 0;
+}
+
+.zc-loc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.zc-loc-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #ece9fb;
+  border-radius: 12px;
+  background: #faf9ff;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.zc-loc-item:hover {
+  background: #f4f1ff;
+  border-color: #dcd4ff;
+  transform: translateY(-1px);
+}
+
+.zc-loc-item--selected {
+  border-color: #5b2eff;
+  background: #f4f1ff;
+  box-shadow: 0 0 0 1px #5b2eff;
+}
+
+.zc-loc-item-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.zc-loc-tag-pill {
+  background: #ede6ff;
+  color: #5b2eff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+}
+
+.zc-loc-item-area {
+  display: block;
+  font-size: 0.88rem;
+  color: #14121f;
+}
+
+.zc-loc-item-city {
+  font-size: 0.74rem;
+  color: #8a84a8;
+}
+
+.zc-loc-eta-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #10b981;
+  background: #ecfdf5;
+  padding: 0.25rem 0.55rem;
+  border-radius: 6px;
+}

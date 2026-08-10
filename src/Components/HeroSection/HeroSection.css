@@ -1,0 +1,199 @@
+/* ============================================================
+   ZippyCart — Crisp White Background Hero Section
+   Black & White with Olive Grey Green Theme
+   ============================================================ */
+
+.zc-hero-fresh-root {
+  padding: 1.2rem clamp(0.75rem, 3vw, 2rem) 1.2rem;
+  background-color: #F8F9FA;
+  font-family: "Inter", sans-serif;
+}
+
+.zc-hero-fresh-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Main Curved Card - Pure White with Soft Olive Tint & Border */
+.zc-hero-curved-card {
+  background: #FFFFFF; /* Crisp Pure White */
+  border: 1.5px solid #E4E7E1;
+  border-radius: 24px 24px 36px 36px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 12px 36px rgba(24, 24, 27, 0.07);
+}
+
+.zc-hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2.2rem clamp(1.5rem, 4vw, 3.5rem) 1.8rem;
+  min-height: 320px;
+}
+
+/* Left Column */
+.zc-hero-left-content {
+  display: flex;
+  flex-direction: column;
+  z-index: 2;
+}
+
+.zc-hero-main-title {
+  font-family: "Space Grotesk", serif, sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.9rem, 3.5vw, 3rem);
+  line-height: 1.15;
+  color: #18181B; /* Solid Charcoal Black */
+  letter-spacing: -0.03em;
+  margin-bottom: 0.8rem;
+}
+
+.zc-hero-subtext {
+  font-size: clamp(0.85rem, 1.3vw, 0.98rem);
+  color: #52525B; /* Slate Grey */
+  line-height: 1.55;
+  max-width: 440px;
+  margin-bottom: 1.4rem;
+}
+
+/* Shop Now Button in Olive Green */
+.zc-hero-cta-row {
+  margin-bottom: 0;
+}
+
+.zc-hero-shop-btn {
+  background: #5B6E41; /* Earthy Olive Green */
+  color: #FFFFFF;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.75rem 2rem;
+  border-radius: 9999px;
+  border: 1px solid #7E9362;
+  box-shadow: 0 6px 20px rgba(91, 110, 65, 0.35);
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+}
+
+.zc-hero-shop-btn:hover {
+  background: #6D824E;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(91, 110, 65, 0.45);
+}
+
+.zc-hero-shop-btn:active {
+  transform: scale(0.98);
+}
+
+/* Right Visual Column */
+.zc-hero-right-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.zc-courier-img-frame {
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 16 / 11;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(24, 24, 27, 0.12);
+  border: 1.5px solid #E4E7E1;
+}
+
+.zc-courier-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* Floating Review Badge */
+.zc-floating-review-badge {
+  position: absolute;
+  bottom: 12px;
+  left: -15px;
+  background: #FFFFFF;
+  border-radius: 9999px;
+  padding: 0.45rem 0.95rem 0.45rem 0.55rem;
+  box-shadow: 0 8px 24px rgba(24, 24, 27, 0.12);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  z-index: 3;
+  border: 1.5px solid #E4E7E1;
+}
+
+.zc-badge-bag-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #F0F4ED;
+  border: 1px solid #E2EAD9;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.zc-badge-review-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.zc-badge-review-info strong {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #18181B;
+}
+
+.zc-badge-stars {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.zc-star-icon {
+  color: #5B6E41;
+  font-size: 0.76rem;
+}
+
+.zc-rating-val {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #18181B;
+}
+
+.zc-review-count {
+  font-size: 0.68rem;
+  color: #71717A;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .zc-hero-grid {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.25rem 1.5rem;
+    text-align: center;
+  }
+
+  .zc-hero-left-content {
+    align-items: center;
+  }
+
+  .zc-hero-subtext {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .zc-floating-review-badge {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -12px;
+  }
+}
